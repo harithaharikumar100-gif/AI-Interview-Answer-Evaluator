@@ -1,0 +1,59 @@
+What is Natural Language Processing?|Natural Language Processing is a field of artificial intelligence that enables computers to understand, interpret and generate human language.
+
+What are the main tasks of NLP?|Common NLP tasks include text classification, sentiment analysis, machine translation, named entity recognition, question answering and text summarization.
+
+What is tokenization?|Tokenization is the process of splitting text into smaller units such as words or sentences called tokens.
+
+What are stopwords in NLP?|Stopwords are commonly used words such as "the", "is", and "and" that usually carry little meaning and are often removed during text preprocessing.
+
+What is stemming?|Stemming is the process of reducing words to their base or root form by removing suffixes.
+
+What is lemmatization?|Lemmatization is the process of converting a word to its base dictionary form called a lemma while considering the context.
+
+What is text preprocessing?|Text preprocessing refers to cleaning and preparing raw text data for NLP tasks using techniques such as tokenization, stopword removal, normalization and stemming.
+
+What is bag of words?|Bag of Words is a text representation technique that converts text into numerical vectors based on word frequency without considering word order.
+
+What is TF-IDF?|TF-IDF stands for Term Frequency–Inverse Document Frequency and is used to measure the importance of a word in a document relative to a collection of documents.
+
+What is cosine similarity?|Cosine similarity is a metric used to measure how similar two text vectors are by calculating the cosine of the angle between them.
+
+What is word embedding?|Word embedding is a technique that represents words as dense numerical vectors capturing semantic meaning and relationships between words.
+
+What is Word2Vec?|Word2Vec is a neural network based model used to generate word embeddings that capture semantic relationships between words.
+
+What is GloVe?|GloVe is a word embedding technique that uses global word co-occurrence statistics to generate vector representations of words.
+
+What are n-grams?|N-grams are sequences of N consecutive words used in NLP to capture word order and context.
+
+What is named entity recognition?|Named Entity Recognition is an NLP task that identifies entities such as names of people, organizations, locations and dates in text.
+
+What is part of speech tagging?|Part of Speech tagging is the process of labeling words in a sentence with their grammatical category such as noun, verb or adjective.
+
+What is sentiment analysis?|Sentiment analysis is the process of determining the emotional tone or opinion expressed in a piece of text.
+
+What is machine translation?|Machine translation is an NLP task that automatically translates text from one language to another.
+
+What is text classification?|Text classification is the task of assigning predefined categories to text documents based on their content.
+
+What is text summarization?|Text summarization is the process of generating a concise summary of a longer text while preserving its key information.
+
+What is a language model?|A language model is a system that predicts the probability of a sequence of words and is used for tasks such as text generation and speech recognition.
+
+What is BERT?|BERT is a transformer-based language model that understands context by analyzing words in relation to all other words in a sentence.
+
+What is transformer architecture?|Transformer architecture is a deep learning model that uses self-attention mechanisms to process sequential data efficiently.
+
+What is attention mechanism?|Attention mechanism allows neural networks to focus on important words in a sentence when processing text.
+
+What is sequence to sequence model?|A sequence to sequence model is a neural network architecture used for tasks like machine translation where an input sequence is converted to an output sequence.
+
+What is topic modeling?|Topic modeling is an NLP technique used to discover hidden topics in large collections of documents.
+
+What is Latent Dirichlet Allocation?|Latent Dirichlet Allocation is a popular topic modeling algorithm that identifies topics in a collection of documents.
+
+What is speech recognition?|Speech recognition is the technology that converts spoken language into written text.
+
+What is question answering in NLP?|Question answering systems automatically answer questions posed in natural language using knowledge from documents or databases.
+
+What is information retrieval?|Information retrieval is the process of finding relevant documents or information from a large collection based on a user query.
